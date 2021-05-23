@@ -1,0 +1,7 @@
+# PHPunit – Unit Testing Framework
+
+
+## Overview:
+PHPUnit is a framework independent library for unit testing PHP. Unit testing is a method by which small units of code are tested against expected results. Traditional testing tests an app as a whole meaning that individual components rarely get tested alone. This can result in errors going undetected for a long time and it can be difficult to isolate the cause of a specific bug within the code.
+With unit testing we test each component of the code individually. All components can be tested at least once. A major advantage of this approach is that it becomes easier to detect bugs early on. The small scope means it is easier to track down the cause of bugs when they occur.
+The PHPUnit supports the following concepts:
